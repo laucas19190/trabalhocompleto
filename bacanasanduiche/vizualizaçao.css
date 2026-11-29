@@ -1,0 +1,38 @@
+
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.produto {
+    background: #ede9e9;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.produto h3 {
+    color: orangered;
+}
+
+
+button {
+    background: orangered;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: darkorange;
+}
+.imagen{
+      width: 160px;
+    height: 160px;
+    object-fit: contain;
+}

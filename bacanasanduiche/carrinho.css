@@ -1,0 +1,50 @@
+
+.f{ 
+  width: 160px;
+    height: 160px;
+    object-fit: contain;
+}
+.pizza{ 
+      width: 160px;
+    height: 160px;
+    object-fit: contain;
+}
+.siri{ 
+     width: 160px;
+    height: 160px;
+    object-fit: contain;
+}
+.preco { 
+    background-color: #c7dac9;
+    color: rgb(0, 126, 10);
+    font-size: 18px;
+    padding: 4px 6px;
+}
+.btn-laranja {
+    background-color: orangered;
+    color: white;
+    border: none;
+}
+nav{
+    background-color: #ff6a00;
+    border-radius: 15px;
+    margin: 15px;
+}
+.resumo{
+    width: 50%;
+    margin: 20px auto;
+}
+.cinza{
+    color: #7b7e7b;
+}
+.btn-finalizar {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 15px;
+    font-size: 18px;
+    background-color: #ff4b0b;
+    color: white;
+    border: none;
+}
+

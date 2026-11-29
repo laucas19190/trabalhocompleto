@@ -1,0 +1,31 @@
+body{
+    background-color: orangered;
+}
+
+.aura{
+    background-color: white;
+    border: 1px solid black;
+    width: 500px;
+    height: 500px;
+    margin-top: 10%;
+    margin-left: 36%;
+    display: flex;
+}
+.aura h1{
+    text-align: center;
+    margin-top: 200px;
+    margin-left: 50px;
+    display: flex;
+}
+.aura p{
+    text-align: center;
+    display: flex;
+    margin-top: 270px;
+    margin-right: 260px;
+}
+
+.aura img{
+    display: flex;
+    height: 150px;
+    width: 150px;
+}
